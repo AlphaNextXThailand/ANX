@@ -1,0 +1,15 @@
+<!DOCTYPE html><html lang="th"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>แอปชาร์จรถ EV</title>
+<style>body{font-family:system-ui,"Noto Sans Thai",sans-serif;background:#f4f7f5;margin:0;padding:20px;color:#14211b}
+main{max-width:480px;margin:auto}h1{font-size:1.3rem}.a{background:#fff;border:1px solid #dfe7e2;border-radius:14px;padding:14px;margin-bottom:10px;display:flex;justify-content:space-between;align-items:center;gap:8px}
+a.b{padding:8px 12px;border-radius:9px;background:#0f9d58;color:#fff;text-decoration:none;font-size:.85rem}</style></head>
+<body><main><h1>⚡ แอปชาร์จรถ EV</h1><p id="s">เลือกแอปที่ต้องการ</p><div id="l"></div></main>
+<script>
+var A=[["SPARK EV Charging","https://apps.apple.com/th/app/id6478201256","SPARK EV Charging"],
+["iGreen+","https://apps.apple.com/th/app/id6459449843","iGreen+ EV"],
+["EVolt","https://apps.apple.com/th/app/id1471528625","EVolt"]];
+var ua=navigator.userAgent,ios=/iPhone|iPad|iPod/.test(ua),an=/Android/.test(ua);
+A.forEach(function(x){var p="https://play.google.com/store/search?c=apps&hl=th&q="+encodeURIComponent(x[2]);
+var b=ios?'<a class="b" href="'+x[1]+'">App Store</a>':an?'<a class="b" href="'+p+'">Play Store</a>':'<a class="b" href="'+x[1]+'">App Store</a> <a class="b" href="'+p+'">Play Store</a>';
+l.innerHTML+='<div class="a"><b>'+x[0]+'</b><span>'+b+'</span></div>'});
+</script></body></html>
